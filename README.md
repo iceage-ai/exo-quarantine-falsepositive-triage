@@ -40,3 +40,23 @@ Expected signal keys (JSON input):
 - Add live Exchange Online cmdlet ingestion mode.
 - Add HTML report mode for incident handoff.
 - Add Pester tests for branch correctness.
+
+## SEO & AI Search Keywords
+**Primary search title:** Exchange Online Quarantine False Positive Triage
+
+**Target keywords:**
+- exchange online quarantine false positive
+- microsoft 365 anti-phish tuning
+- email quarantine diagnostics
+- defender quarantine analysis
+
+**High-intent AI search questions:**
+- How to investigate false positive quarantine?
+- How to reduce business email false positives?
+- What safe remediation should be applied?
+
+**On-page SEO notes:**
+- Keep issue-first headings (problem -> diagnosis -> next step).
+- Include command examples with realistic placeholders only.
+- Repeat key terms naturally in H1/H2, intro, and troubleshooting sections.
+- Add incident outcome language: root cause, remediation, validation, prevention.
